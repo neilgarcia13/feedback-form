@@ -11,8 +11,39 @@
   <link href="https://fonts.googleapis.com/css2?family=LXGW+Marker+Gothic&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Varela+Round&display=swap" rel="stylesheet">
 </head>
 <body>
-  
-  <h1 class="font-bold text-3xl">VAG Rounded Black</h1>
+  <nav>
+
+    <div class="flex bg-[#eeeeee] justify-around items-center p-5">
+
+      <div>
+        <img src="images/jollibee-logo.png" alt="Jollibee" width="128px">
+      </div>
+      
+      <div class="w-[248px] flex justify-between items-center">
+        <a href="#">Home</a>
+        <a href="feedback.php">Feedback</a>
+        <a href="about.php">About</a>
+      </div>
+      
+    </div>
+  </nav>
+
+  <main>
+
+    <div class="flex flex-col justify-center items-center gap-5 p-5 m-5">
+
+      <div>
+        <img src="images/jollibee-logo.png" alt="Jollibee" width="256px">
+      </div>
+      
+      <div class="flex flex-col justify-center items-center gap-2">
+        <h2 class="text-2xl font-extrabold">Feedback Form</h2>
+        <span>Leave a feedback/suggestion for our branch!</span>
+      </div>
+      
+    </div>
+
+  </main>
 
 </body>
 </html>
