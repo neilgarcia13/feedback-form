@@ -3,7 +3,7 @@
 
     <img src="images/jollibee-logo.png" alt="Jollibee" width="256px">
     <h2 class="text-2xl font-extrabold">Feedback Form</h2>
-    <span>Leave a feedback/suggestion for our branch!</span>   
+    <span>Leave a feedback/suggestion for our branch!</span>
 
     <form action="" class="mt-10 flex flex-col gap-5 w-1/3">
 
