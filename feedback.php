@@ -20,15 +20,19 @@
       <?php if (empty($feedbacks)): ?>
         <p class="font-bold text-center">There is no feedback yet.</p>
       <?php endif; ?>
+      
+      <div class="w-full">
+        <?php foreach($feedbacks as $feedback): ?>
+          <div class="text-center text-sm md:text-base w-full p-5 mb-5 border border-[#DA001C] rounded-lg">          
+            <?php echo $feedback['body'];  ?>
+            <div class="mt-3 text-[#727274]">
+              By: <?php echo $feedback['name'];  ?> on <?php echo date("F j, Y", strtotime($feedback['date'])); ?>
+            </div>    
+          </div>
+        <?php endforeach; ?>
+      </div>
 
-      <?php foreach($feedbacks as $feedback): ?>
-        <div class="text-center w-full p-5 border border-[#DA001C] rounded-lg">          
-          <?php echo $feedback['body'];  ?>
-          <div class="mt-3 text-[#727274]">
-            By: <?php echo $feedback['name'];  ?> on <?php echo date("F j, Y", strtotime($feedback['date'])); ?>
-          </div>    
-        </div>
-      <?php endforeach; ?>       
+             
     </div>
 
   </div>

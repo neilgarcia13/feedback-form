@@ -45,13 +45,13 @@
   
   ?>
 
-  <div class="flex flex-col justify-center items-center gap-3 p-5 m-5">
+  <div class="flex flex-col items-center gap-3 p-5 m-5">
 
     <img src="images/jollibee-logo.png" alt="Jollibee" width="256px">
-    <h2 class="text-2xl font-extrabold">Feedback Form</h2>
-    <span>Leave a feedback/suggestion for our branch!</span>
+    <h2 class="text-xl md:text-2xl text-center font-extrabold">Feedback Form</h2>
+    <span class="text-sm md:text-lg">Leave a feedback/suggestion for our branch!</span>
 
-    <form action="<?php echo htmlspecialchars($_SERVER['PHP_SELF']); ?>" method="POST" class="mt-10 flex flex-col gap-5 w-1/3">
+    <form action="<?php echo htmlspecialchars($_SERVER['PHP_SELF']); ?>" method="POST" class="mt-10 flex flex-col gap-5 w-full md:w-1/3">
 
       <div class="flex flex-col gap-2">
         <label for="name" class="font-bold">Name</label>
