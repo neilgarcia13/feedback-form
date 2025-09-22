@@ -19,7 +19,7 @@
   <nav>
     <div class="flex bg-[#eeeeee] justify-around items-center p-5">
 
-      <div>
+      <div class="sr-only sm:not-sr-only">
         <a href="index.php"><img src="images/jollibee-logo.png" alt="Jollibee" width="128px"></a>
       </div>
       
